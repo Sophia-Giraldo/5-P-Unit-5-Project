@@ -1,7 +1,7 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
-[  ] border:, margin:, and padding: 
+[ yes ] <div> and <span>
+[ yes ] border:, margin:, and padding: 
 [  ] Three Images
 
 Select TWO Additional Features to Add  
@@ -19,9 +19,11 @@ Select TWO Additional Features to Add
 <head>
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bonheur+Royale&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+
   <style>
 
     body{
@@ -29,22 +31,48 @@ Select TWO Additional Features to Add
     }
 
     h1, p{
-      color:rgb(56, 20, 11);
-      font-family: "Bonheur Royale", cursive;
+      color:rgb(97, 32, 16);
+      font-family: "IM Fell English", serif;
       font-weight: 400;
       font-style: normal;
     }
 
+    #intro{
+      background-color:rgb(233, 126, 126);
+      margin:20px;
+      border:5px solid rgb(121, 14, 14);
+      padding:5px;
+      border-radius:30px;
+    }
+
+    #fold{
+      background-color:rgb(238, 152, 73);
+      margin:20px;
+      border:5px solid rgb(121, 14, 14);
+      padding:5px;
+      border-radius:30px;
+    }
+
+    .importance{
+      color:rgb(151, 39, 39)
+    }
   </style>
 </head>
 <body>
 
- <center><h1>InvitationInvitationInvitationInvitation</h1></center>
+ <center><h1><em>InvitationInvitationInvitationInvitation</em></h1></center>
 
- <div>
-  <p>Everyone who is able to read this is cordially invited to my fake party!!<br>
-  Who am I? I am Blorp Smoop. I am hosting everyone who can read this.</p>
+ <div id="intro">
+  <p>Everyone who is able to read this is cordially invited to my fake party!!<br><br>
+  Who am I? I am Blorp Smoop. I am hosting everyone who can read this.<br><br>
+  I'm hosting a very special occasion:<br><br>
+  <span class="importance"><strong>BLORP SMOOP [AND CO] SELF-INDULGENCE NIGHT.</strong></span></p>
  </div>
+
+<div id="fold">
+<p>What does that mean?:<br><br>
+This is me, <strong>Blorp Smoop</strong>, requesting you to send over a folder <em>(or multiple folders, I don't judge)</em> of all your best <strong>self-indulgence</strong> fandom-wise.</p>
+</div>
 
 </body>
 </html>
