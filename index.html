@@ -30,7 +30,7 @@ Select TWO Additional Features to Add
       background-color:crimson
     }
 
-    h1, p{
+    h1, h3, p, li{
       color:rgb(97, 32, 16);
       font-family: "IM Fell English", serif;
       font-weight: 400;
@@ -53,9 +53,71 @@ Select TWO Additional Features to Add
       border-radius:30px;
     }
 
+    #morp{
+      text-decoration:underline;
+    }
+
+    #require{
+      background-color:rgb(102, 206, 88);
+      margin:20px;
+      border:5px solid rgb(121, 14, 14);
+      padding:5px;
+      border-radius:30px;
+    }
+
+    #badbad{
+      background-color:rgb(199, 83, 223);
+      margin:20px;
+      border:5px solid rgb(121, 14, 14);
+      padding:5px;
+      border-radius:30px;
+    }
+
     .importance{
       color:rgb(151, 39, 39)
     }
+
+    .flip-card {
+    background-color: transparent;
+    width: 300px;
+    height: 300px;
+    perspective: 1000px;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+      box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front, .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+
+    .flip-card-front {
+      background-color: #bbb;
+      color: black;
+    }
+
+    .flip-card-back {
+      background-color: #2980b9;
+      color: white;
+      transform: rotateY(180deg);
+      line-height: 1.5cap;
+    }
+
   </style>
 </head>
 <body>
@@ -72,6 +134,43 @@ Select TWO Additional Features to Add
 <div id="fold">
 <p>What does that mean?:<br><br>
 This is me, <strong>Blorp Smoop</strong>, requesting you to send over a folder <em>(or multiple folders, I don't judge)</em> of all your best <strong>self-indulgence</strong> fandom-wise.</p>
+</div>
+
+<center>
+  <div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsTRkR6v5_aneKyISsReU5xLJjg-8tkmBN5TZ3WC0ang&s=10" alt="fireworks" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h3><span id="morp">SELF-INDULGENCE????</span></h3> 
+      <p>edits, fanfics, drawings, compilations, playlists, <strong>hand over ALL of it.</strong></p>
+      <img src="https://media1.tenor.com/m/4hL3x9h72ZUAAAAC/buck-teeth-happy.gif" alt="buck teeth happy meme" width="150" id="yippee"> 
+      <p>we love that guy.</p>
+    </div>
+  </div>
+</div>
+</center>
+
+<div id="require">
+  <p>Requiements:<br>
+  If you wish to please me, Blorp Smoop, you must bring offerings consisting of the following:<br>
+  <ul>
+    <li>X-Men<br>
+      <em>[especially Quicksilver (Evan Peters one)]</em></li>
+    <li>Lestat de Lioncourt</li>
+    <li>MCU<br>
+      <em>[specifically Loki, Iron Man, Black Widow, Wanda Maximoff, Bucky Barnes]</em><br>
+      <em>I also accept just Avengers being a family because I mourn the Avengers 2012-Age of Ultron 2015 era</em>
+    </li>
+    <li>Jake Peralta</li>
+    <li>Glee (for my pure enjoyment)</li>
+    <li></li>
+  </ul></p>
+</div>
+
+<div id="badbad">
+  <p>PUNISHMENTS:</p>
 </div>
 
 </body>
